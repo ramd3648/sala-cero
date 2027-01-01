@@ -1,6 +1,6 @@
 {
- "code": 11,
- "name": "0.9.1",
- "notes": "Ahora puedes acercarte a cualquier parte de la sala. Sombras suaves que ya no saltan al girar.",
+ "code": 12,
+ "name": "0.9.2",
+ "notes": "La historia ya se cuenta: una escena corta en cada mundo y una sección Historia para quien quiera leer más.",
  "apk": "https://github.com/ramd3648/sala-cero/raw/main/sala-cero.apk"
 }

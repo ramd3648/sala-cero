@@ -1,6 +1,6 @@
 {
- "code": 14,
- "name": "1.0.0",
- "notes": "Juego nuevo: La escuela que no duerme. 25 salas, otra historia y otros dibujos. Empiezas de cero; conservas tus pistas.",
+ "code": 15,
+ "name": "1.1.0",
+ "notes": "Salas redibujadas, pruebas con más lógica, historia ilustrada, menos mensajes y sin arrastrar de lado.",
  "apk": "https://github.com/ramd3648/sala-cero/raw/main/sala-cero.apk"
 }
